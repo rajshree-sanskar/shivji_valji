@@ -1,0 +1,221 @@
+{
+ "doctype": "DocType",
+ "name": "Reverse Auction",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "RA-.####",
+   "default": "RA-.####",
+   "hidden": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "plant",
+   "fieldtype": "Link",
+   "label": "Plant",
+   "options": "Client Plant"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Product",
+   "options": "Item",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rental_costing",
+   "fieldtype": "Link",
+   "label": "Rental Costing (floor / target)",
+   "options": "Rental Costing"
+  },
+  {
+   "fieldname": "auction_date",
+   "fieldtype": "Date",
+   "label": "Auction Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nLive\nCompleted\nNo Bid",
+   "default": "Planned",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Pre-Auction Brief"
+  },
+  {
+   "fieldname": "floor_price",
+   "fieldtype": "Currency",
+   "label": "Floor Price",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "target_price",
+   "fieldtype": "Currency",
+   "label": "Target Price",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "suggested_opening_bid",
+   "fieldtype": "Currency",
+   "label": "Suggested Opening Bid",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "bid_decision",
+   "fieldtype": "Select",
+   "label": "Bid / No-Bid",
+   "options": "\nBid\nNo Bid",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "brief_notes",
+   "fieldtype": "Small Text",
+   "label": "Brief Notes (auto)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Rounds"
+  },
+  {
+   "fieldname": "rounds",
+   "fieldtype": "Table",
+   "label": "Rounds",
+   "options": "Auction Round"
+  },
+  {
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Outcome & Post-Mortem"
+  },
+  {
+   "fieldname": "winner",
+   "fieldtype": "Data",
+   "label": "Winner"
+  },
+  {
+   "fieldname": "final_l1_price",
+   "fieldtype": "Currency",
+   "label": "Final L1 Price",
+   "precision": "2"
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "label": "Result",
+   "options": "\nWon\nLost",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "post_mortem",
+   "fieldtype": "Text Editor",
+   "label": "Post-Mortem"
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "owner": "Administrator",
+ "is_submittable": 0,
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Operations Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Stock Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Director",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

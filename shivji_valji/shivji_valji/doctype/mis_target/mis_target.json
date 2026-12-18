@@ -1,0 +1,132 @@
+{
+ "doctype": "DocType",
+ "name": "MIS Target",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "period",
+   "fieldtype": "Data",
+   "label": "Period (YYYY-MM)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "vertical",
+   "fieldtype": "Link",
+   "label": "Vertical (Item Group)",
+   "options": "Item Group",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "revenue_target",
+   "fieldtype": "Currency",
+   "label": "Revenue Target",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "margin_target_pct",
+   "fieldtype": "Percent",
+   "label": "Margin Target Pct",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "utilisation_target_pct",
+   "fieldtype": "Percent",
+   "label": "Utilisation Target Pct",
+   "in_list_view": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "owner": "Administrator",
+ "is_submittable": 0,
+ "autoname": "autoincrement",
+ "naming_rule": "Autoincrement",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Operations Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Stock Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Director",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

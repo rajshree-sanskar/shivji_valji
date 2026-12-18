@@ -1,0 +1,92 @@
+{
+ "doctype": "DocType",
+ "name": "Cost Band Settings",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "issingle": 1,
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0,
+ "fields": [
+  {
+   "fieldname": "intro",
+   "fieldtype": "HTML",
+   "label": "About",
+   "options": "<p class='text-muted'>Past project costs are grouped into these shed-size bands. The cost suggestions on a project or costing use the band that matches the shed's area. A shed whose area equals a band's upper limit falls in the next band.</p>"
+  },
+  {
+   "fieldname": "bands",
+   "fieldtype": "Table",
+   "label": "Shed Size Bands",
+   "options": "Cost Band",
+   "reqd": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Operations Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Director",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

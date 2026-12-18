@@ -1,0 +1,40 @@
+{
+ "doctype": "DocType",
+ "name": "Cost Band",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "from_area",
+   "fieldtype": "Float",
+   "label": "From Area (sq ft)",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 2,
+   "description": "Included in this band"
+  },
+  {
+   "fieldname": "to_area",
+   "fieldtype": "Float",
+   "label": "Up to Area (sq ft)",
+   "in_list_view": 1,
+   "columns": 2,
+   "description": "Leave blank for no upper limit"
+  },
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "label": "Band Name",
+   "in_list_view": 1,
+   "columns": 4
+  }
+ ]
+}

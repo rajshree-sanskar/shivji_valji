@@ -1,0 +1,114 @@
+{
+ "doctype": "DocType",
+ "name": "Billing Milestone",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "milestone",
+   "fieldtype": "Select",
+   "label": "Milestone",
+   "options": "Advance\nOn Material Receipt\nOn Handover\nMonthly Instalment\nMonthly Area-based\nMob/Demob\nCompletion",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "trigger_type",
+   "fieldtype": "Select",
+   "label": "Trigger",
+   "options": "Date\nEvent",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "period_from",
+   "fieldtype": "Date",
+   "label": "Period From",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "period_to",
+   "fieldtype": "Date",
+   "label": "Period To",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "percent",
+   "fieldtype": "Percent",
+   "label": "% of Contract",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Check",
+   "label": "Invoiced",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "Sales Invoice",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "event_done",
+   "fieldtype": "Check",
+   "label": "Event Occurred"
+  },
+  {
+   "fieldname": "event_ref",
+   "fieldtype": "Data",
+   "label": "Event Reference"
+  },
+  {
+   "fieldname": "evidence",
+   "fieldtype": "Data",
+   "label": "Evidence Attached"
+  },
+  {
+   "fieldname": "shed",
+   "fieldtype": "Link",
+   "label": "Shed",
+   "options": "Shed"
+  },
+  {
+   "fieldname": "proforma_ref",
+   "fieldtype": "Data",
+   "label": "Proforma / Payment Request"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nProforma Raised\nDraft Invoice Created\nInvoiced\nPaid",
+   "default": "Pending",
+   "in_list_view": 1,
+   "columns": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator"
+}

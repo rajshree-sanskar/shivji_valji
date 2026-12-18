@@ -1,0 +1,30 @@
+{
+ "doctype": "Report",
+ "name": "Spend Analysis",
+ "report_name": "Spend Analysis",
+ "ref_doctype": "Purchase Invoice",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "Shivji Valji",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Sales Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Operations Manager"
+  },
+  {
+   "role": "Director"
+  },
+  {
+   "role": "Stock Manager"
+  }
+ ],
+ "disabled": 0
+}

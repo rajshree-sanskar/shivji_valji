@@ -1,0 +1,2 @@
+{"name": "Shivji Valji Supervisor", "short_name": "SV Site", "start_url": "./index.html", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f4e79",
+ "icons": [{"src": "../images/shivji-logo.png", "sizes": "497x210", "type": "image/png"}]}

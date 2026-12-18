@@ -1,0 +1,30 @@
+{
+ "doctype": "Report",
+ "name": "Control Exceptions",
+ "report_name": "Control Exceptions",
+ "ref_doctype": "Authority Violation",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "Shivji Valji",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Sales Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Operations Manager"
+  },
+  {
+   "role": "Director"
+  },
+  {
+   "role": "Stock Manager"
+  }
+ ],
+ "disabled": 0
+}

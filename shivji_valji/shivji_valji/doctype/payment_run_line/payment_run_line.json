@@ -1,0 +1,58 @@
+{
+ "doctype": "DocType",
+ "name": "Payment Run Line",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "purchase_invoice",
+   "fieldtype": "Link",
+   "label": "Purchase Invoice",
+   "options": "Purchase Invoice",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "Supplier",
+   "options": "Supplier",
+   "in_list_view": 1,
+   "fetch_from": "purchase_invoice.supplier"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "label": "Mode",
+   "options": "NEFT\nRTGS\nUPI\nIMPS",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "upi_id",
+   "fieldtype": "Data",
+   "label": "Upi Id"
+  },
+  {
+   "fieldname": "payment_entry",
+   "fieldtype": "Link",
+   "label": "Payment Entry",
+   "options": "Payment Entry",
+   "read_only": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0
+}

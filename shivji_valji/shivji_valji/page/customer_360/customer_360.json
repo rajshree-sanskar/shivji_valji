@@ -1,0 +1,9 @@
+{
+ "doctype": "Page",
+ "name": "customer-360",
+ "page_name": "customer-360",
+ "title": "Customer 360",
+ "module": "Shivji Valji",
+ "standard": "Yes",
+ "roles": [{"role": "System Manager"}, {"role": "Sales Manager"}, {"role": "Sales User"}, {"role": "Accounts Manager"}, {"role": "Director"}, {"role": "Operations Manager"}]
+}

@@ -1,0 +1,20 @@
+{
+ "doctype": "DocType",
+ "name": "Task Hand-off Settings",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 1,
+ "engine": "InnoDB",
+ "fields": [
+  {"fieldname": "intro", "fieldtype": "HTML", "label": "About",
+   "options": "<p class='text-muted'>When an order moves forward, the next person gets a task on their My Work board. Choose below who gets each step and how many days they have.</p>"},
+  {"fieldname": "stages", "fieldtype": "Table", "label": "Who does what", "options": "Task Hand-off Stage", "reqd": 1}
+ ],
+ "permissions": [
+  {"role": "System Manager", "read": 1, "write": 1, "create": 1},
+  {"role": "Sales Manager", "read": 1, "write": 1},
+  {"role": "Operations Manager", "read": 1, "write": 1},
+  {"role": "Accounts Manager", "read": 1}
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "doctype": "DocType",
+ "name": "Lead Tier Rule",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "tier",
+   "fieldtype": "Data",
+   "label": "Tier",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "min_score",
+   "fieldtype": "Int",
+   "label": "Minimum Score",
+   "reqd": 1
+  },
+  {
+   "fieldname": "qualifier_role",
+   "fieldtype": "Link",
+   "label": "Qualified By",
+   "options": "Role"
+  },
+  {
+   "fieldname": "response_hours",
+   "fieldtype": "Int",
+   "label": "Respond Within (hours)"
+  },
+  {
+   "fieldname": "site_visit_required",
+   "fieldtype": "Check",
+   "label": "Site Visit Required"
+  },
+  {
+   "fieldname": "visit_within_days",
+   "fieldtype": "Int",
+   "label": "Visit Within (days)"
+  },
+  {
+   "fieldname": "depth",
+   "fieldtype": "Select",
+   "label": "Qualification Depth",
+   "options": "Light\nStandard\nDeep"
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "owner": "Administrator",
+ "is_submittable": 0,
+ "autoname": "field:tier",
+ "naming_rule": "By fieldname",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Operations Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Stock Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Director",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Cash Schedule",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "month_no",
+   "fieldtype": "Int",
+   "label": "Month",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "label": "Receipt Date",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Receipt",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cumulative",
+   "fieldtype": "Currency",
+   "label": "Cumulative",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "discounted",
+   "fieldtype": "Currency",
+   "label": "Discounted at Cost of Money",
+   "in_list_view": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0
+}

@@ -1,0 +1,27 @@
+{
+ "doctype": "Report",
+ "name": "Team Work",
+ "report_name": "Team Work",
+ "ref_doctype": "ToDo",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "Shivji Valji",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Sales Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Operations Manager"
+  },
+  {
+   "role": "Director"
+  }
+ ],
+ "disabled": 0
+}

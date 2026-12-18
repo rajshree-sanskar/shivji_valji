@@ -1,0 +1,49 @@
+{
+ "doctype": "DocType",
+ "name": "Auction Round",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "round_no",
+   "fieldtype": "Int",
+   "label": "Round",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "our_bid",
+   "fieldtype": "Currency",
+   "label": "Our Bid (\u20b9/sq ft/mo)",
+   "in_list_view": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "our_rank",
+   "fieldtype": "Data",
+   "label": "Our Rank",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "l1_price",
+   "fieldtype": "Currency",
+   "label": "L1 Price",
+   "in_list_view": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "l1_bidder",
+   "fieldtype": "Data",
+   "label": "L1 Bidder",
+   "in_list_view": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0
+}

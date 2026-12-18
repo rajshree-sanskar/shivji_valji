@@ -1,0 +1,47 @@
+{
+ "doctype": "DocType",
+ "name": "PO Stage History",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "stage",
+   "fieldtype": "Select",
+   "label": "Stage",
+   "options": "LOI\nDraft PO\nFinal PO\nReturned with Comments\nMutually Approved\nAmended",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "on_date",
+   "fieldtype": "Date",
+   "label": "On",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "version",
+   "fieldtype": "Int",
+   "label": "Version",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "pending_with",
+   "fieldtype": "Data",
+   "label": "Pending With",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Data",
+   "label": "Note"
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0
+}

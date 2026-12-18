@@ -1,0 +1,126 @@
+{
+ "doctype": "DocType",
+ "name": "Project Cost Line",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "owner": "Administrator",
+ "fields": [
+  {
+   "fieldname": "cost_head",
+   "fieldtype": "Select",
+   "label": "Cost Head",
+   "options": "Labour\nTransport\nMaterial\nEquipment Hire\nSite Expenses",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "label": "Unit",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "est_qty",
+   "fieldtype": "Float",
+   "label": "Est. Qty",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "est_rate",
+   "fieldtype": "Currency",
+   "label": "Est. Rate",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "est_amount",
+   "fieldtype": "Currency",
+   "label": "Est. Amount",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "budget_qty_to_date",
+   "fieldtype": "Float",
+   "label": "Budget Qty to Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "budget_to_date",
+   "fieldtype": "Currency",
+   "label": "Budget to Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_qty",
+   "fieldtype": "Float",
+   "label": "Actual Qty",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "actual_rate",
+   "fieldtype": "Currency",
+   "label": "Actual Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_amount",
+   "fieldtype": "Currency",
+   "label": "Actual Amount",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "variance",
+   "fieldtype": "Currency",
+   "label": "Variance vs Budget to Date",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "variance_pct",
+   "fieldtype": "Percent",
+   "label": "Variance %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "forecast",
+   "fieldtype": "Currency",
+   "label": "Forecast at Completion",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Small Text",
+   "label": "Actuals Taken From",
+   "read_only": 1
+  }
+ ],
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0
+}

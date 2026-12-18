@@ -1,0 +1,24 @@
+{
+ "doctype": "Report",
+ "name": "TDS Reconciliation",
+ "report_name": "TDS Reconciliation",
+ "ref_doctype": "Purchase Invoice",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "module": "Shivji Valji",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Director"
+  }
+ ],
+ "disabled": 0
+}

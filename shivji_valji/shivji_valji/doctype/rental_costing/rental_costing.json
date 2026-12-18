@@ -1,0 +1,330 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Costing",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "RC-.####",
+   "default": "RC-.####",
+   "hidden": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Client",
+   "options": "Customer",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "plant",
+   "fieldtype": "Link",
+   "label": "Plant / Site",
+   "options": "Client Plant"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Shed Type (Item)",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "area_sqft",
+   "fieldtype": "Float",
+   "label": "Area (sq ft)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "period_months",
+   "fieldtype": "Int",
+   "label": "Contract Period (months)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "quotation",
+   "fieldtype": "Link",
+   "label": "Quotation",
+   "options": "Quotation"
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Reusable Material"
+  },
+  {
+   "fieldname": "purchase_cost_psf",
+   "fieldtype": "Currency",
+   "label": "Purchase Cost / sq ft"
+  },
+  {
+   "fieldname": "life_months",
+   "fieldtype": "Int",
+   "label": "Useful Life (months)",
+   "default": "60"
+  },
+  {
+   "fieldname": "refurb_pct",
+   "fieldtype": "Percent",
+   "label": "Refurbishment (% of cost over life)",
+   "default": "15"
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "loss_pct",
+   "fieldtype": "Percent",
+   "label": "Loss (% of cost over life)",
+   "default": "5"
+  },
+  {
+   "fieldname": "cost_of_money_pct",
+   "fieldtype": "Percent",
+   "label": "Cost of Money (% p.a.)",
+   "default": "12"
+  },
+  {
+   "fieldname": "utilisation_pct",
+   "fieldtype": "Percent",
+   "label": "Utilisation %",
+   "default": "70"
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Job Costs"
+  },
+  {
+   "fieldname": "mob_demob",
+   "fieldtype": "Currency",
+   "label": "Mob / Demob"
+  },
+  {
+   "fieldname": "labour",
+   "fieldtype": "Currency",
+   "label": "Erection Labour"
+  },
+  {
+   "fieldname": "transport",
+   "fieldtype": "Currency",
+   "label": "Transport"
+  },
+  {
+   "fieldname": "c3",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "consumables",
+   "fieldtype": "Currency",
+   "label": "Consumables"
+  },
+  {
+   "fieldname": "site_overhead_monthly",
+   "fieldtype": "Currency",
+   "label": "Site Overheads / month"
+  },
+  {
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Margins"
+  },
+  {
+   "fieldname": "floor_margin_pct",
+   "fieldtype": "Percent",
+   "label": "Floor Margin %",
+   "default": "10"
+  },
+  {
+   "fieldname": "c4",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "target_margin_pct",
+   "fieldtype": "Percent",
+   "label": "Target Margin %",
+   "default": "30"
+  },
+  {
+   "fieldname": "s5",
+   "fieldtype": "Section Break",
+   "label": "Result"
+  },
+  {
+   "fieldname": "material_cost_psf_pm",
+   "fieldtype": "Currency",
+   "label": "Material Cost / sq ft / month",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "full_cost_psf_pm",
+   "fieldtype": "Currency",
+   "label": "Full Cost / sq ft / month",
+   "read_only": 1,
+   "precision": "2",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "floor_price_psf_pm",
+   "fieldtype": "Currency",
+   "label": "Floor Price / sq ft / month",
+   "read_only": 1,
+   "precision": "2",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "c5",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "target_price_psf_pm",
+   "fieldtype": "Currency",
+   "label": "Target Price / sq ft / month",
+   "read_only": 1,
+   "precision": "2",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "contract_value_target",
+   "fieldtype": "Currency",
+   "label": "Contract Value at Target",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contract_value_per_sqft",
+   "fieldtype": "Currency",
+   "label": "Contract Value / sq ft (period)",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "s6",
+   "fieldtype": "Section Break",
+   "label": "Pricing Approval"
+  },
+  {
+   "fieldname": "quoted_rate_psf_pm",
+   "fieldtype": "Currency",
+   "label": "Quoted Rate / sq ft / month",
+   "precision": "2"
+  },
+  {
+   "fieldname": "c6",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "pricing_status",
+   "fieldtype": "Select",
+   "label": "Pricing Status",
+   "options": "\nAt / Above Target\nBelow Target - Manager Approval\nBelow Floor - Director Approval",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "deviation_reason",
+   "fieldtype": "Small Text",
+   "label": "Reason for Deviation"
+  },
+  {
+   "fieldname": "s7",
+   "fieldtype": "Section Break",
+   "label": "Contract Cash Flow"
+  },
+  {
+   "fieldname": "advance_pct",
+   "fieldtype": "Percent",
+   "label": "Advance % of Contract Value",
+   "default": "20"
+  },
+  {
+   "fieldname": "payment_days",
+   "fieldtype": "Int",
+   "label": "Client Payment Days (credit)",
+   "default": "45"
+  },
+  {
+   "fieldname": "cash_schedule",
+   "fieldtype": "Table",
+   "label": "Cash Schedule",
+   "options": "Rental Cash Schedule"
+  },
+  {
+   "fieldname": "npv_contract_value",
+   "fieldtype": "Currency",
+   "label": "Contract Value (present value at cost of money)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "benchmark_note",
+   "fieldtype": "Small Text",
+   "label": "Benchmark from Closed Sheds",
+   "read_only": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "owner": "Administrator",
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field",
+ "search_fields": "customer,product",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

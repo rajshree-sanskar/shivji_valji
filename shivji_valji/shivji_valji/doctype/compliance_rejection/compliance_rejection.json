@@ -1,0 +1,41 @@
+{
+ "doctype": "DocType",
+ "name": "Compliance Rejection",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 1,
+ "editable_grid": 1,
+ "issingle": 0,
+ "fields": [
+  {
+   "fieldname": "rejected_on",
+   "fieldtype": "Date",
+   "label": "Rejected On",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "Reason",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "action_taken",
+   "fieldtype": "Data",
+   "label": "Action Taken",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "resubmitted_on",
+   "fieldtype": "Date",
+   "label": "Resubmitted On",
+   "in_list_view": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0
+}

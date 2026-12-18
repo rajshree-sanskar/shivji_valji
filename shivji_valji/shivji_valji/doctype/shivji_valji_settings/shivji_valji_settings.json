@@ -1,0 +1,281 @@
+{
+ "doctype": "DocType",
+ "name": "Shivji Valji Settings",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "issingle": 1,
+ "fields": [
+  {
+   "fieldname": "s1",
+   "fieldtype": "Section Break",
+   "label": "Sales & Contracts"
+  },
+  {
+   "fieldname": "contract_alert_days",
+   "fieldtype": "Data",
+   "label": "Contract-end Alert Days (comma separated)",
+   "default": "60,30,15"
+  },
+  {
+   "fieldname": "stale_deal_days",
+   "fieldtype": "Int",
+   "label": "Flag Deal as Stale After (days)",
+   "default": "14"
+  },
+  {
+   "fieldname": "quote_followup_days",
+   "fieldtype": "Int",
+   "label": "Quote Follow-up After (days)",
+   "default": "5"
+  },
+  {
+   "fieldname": "cadence_a",
+   "fieldtype": "Int",
+   "label": "Touch Cadence - Tier A (days)",
+   "default": "30"
+  },
+  {
+   "fieldname": "cadence_b",
+   "fieldtype": "Int",
+   "label": "Touch Cadence - Tier B (days)",
+   "default": "60"
+  },
+  {
+   "fieldname": "cadence_c",
+   "fieldtype": "Int",
+   "label": "Touch Cadence - Tier C (days)",
+   "default": "90"
+  },
+  {
+   "fieldname": "po_alert_pct_1",
+   "fieldtype": "Percent",
+   "label": "PO Consumption Alert 1 (%)",
+   "default": "80"
+  },
+  {
+   "fieldname": "po_alert_pct_2",
+   "fieldtype": "Percent",
+   "label": "PO Consumption Alert 2 (%)",
+   "default": "95"
+  },
+  {
+   "fieldname": "extension_escalation_pct",
+   "fieldtype": "Percent",
+   "label": "Extension Price Escalation (%)",
+   "default": "5"
+  },
+  {
+   "fieldname": "target_industries",
+   "fieldtype": "Small Text",
+   "label": "Target Industries (comma separated, used in lead fit score)",
+   "default": "Steel,Sugar,Cement,Oil & Gas,Glass,Infrastructure,Construction"
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Billing & Finance"
+  },
+  {
+   "fieldname": "lock_billing_rate",
+   "fieldtype": "Check",
+   "label": "Lock invoice rate to PO rate",
+   "default": "1"
+  },
+  {
+   "fieldname": "maker_checker",
+   "fieldtype": "Check",
+   "label": "Maker-checker on Sales Invoice (creator cannot submit)",
+   "default": "1"
+  },
+  {
+   "fieldname": "po_required_above",
+   "fieldtype": "Currency",
+   "label": "PO required for purchase bills above",
+   "default": "50000"
+  },
+  {
+   "fieldname": "split_bill_window_days",
+   "fieldtype": "Int",
+   "label": "Split-bill detection window (days)",
+   "default": "7"
+  },
+  {
+   "fieldname": "late_interest_pct",
+   "fieldtype": "Percent",
+   "label": "Default Late-payment Interest (% p.a.)",
+   "default": "18"
+  },
+  {
+   "fieldname": "cost_of_money_pct",
+   "fieldtype": "Percent",
+   "label": "Cost of Money (% p.a.)",
+   "default": "12"
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "allowed_gst_rates",
+   "fieldtype": "Data",
+   "label": "Allowed GST Rates (comma separated)",
+   "default": "18"
+  },
+  {
+   "fieldname": "promise_grace_days",
+   "fieldtype": "Int",
+   "label": "Promise-to-Pay Grace (days)",
+   "default": "2"
+  },
+  {
+   "fieldname": "collection_escalation_role",
+   "fieldtype": "Link",
+   "label": "Escalate Broken Promises To Role",
+   "options": "Role",
+   "default": "Accounts Manager"
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Geography"
+  },
+  {
+   "fieldname": "yard_name",
+   "fieldtype": "Data",
+   "label": "Yard Name",
+   "default": "Mumbai Yard (Marathon Futurex)"
+  },
+  {
+   "fieldname": "yard_lat",
+   "fieldtype": "Float",
+   "label": "Yard Latitude",
+   "default": "18.9946",
+   "precision": "6"
+  },
+  {
+   "fieldname": "yard_lng",
+   "fieldtype": "Float",
+   "label": "Yard Longitude",
+   "default": "72.8258",
+   "precision": "6"
+  },
+  {
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Operations"
+  },
+  {
+   "fieldname": "crew_capacity_sqft_per_day",
+   "fieldtype": "Float",
+   "label": "Erection Capacity per Crew (sq ft/day)",
+   "default": "1500"
+  },
+  {
+   "fieldname": "stores_stock_check_required",
+   "fieldtype": "Check",
+   "label": "Require stock check before purchase indent",
+   "default": "1"
+  },
+  {
+   "fieldname": "excess_issue_needs_approval",
+   "fieldtype": "Check",
+   "label": "Excess issue vs design qty needs approval",
+   "default": "1"
+  },
+  {
+   "fieldname": "pm_overdue_escalation_days",
+   "fieldtype": "Int",
+   "label": "PM Overdue Escalation (days)",
+   "default": "3"
+  },
+  {
+   "fieldname": "compliance_remind_days",
+   "fieldtype": "Int",
+   "label": "Compliance Due Reminder (days before)",
+   "default": "5"
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "owner": "Administrator",
+ "is_submittable": 0,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Operations Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Stock Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Director",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

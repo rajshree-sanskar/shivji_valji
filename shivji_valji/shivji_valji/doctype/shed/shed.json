@@ -1,0 +1,316 @@
+{
+ "doctype": "DocType",
+ "name": "Shed",
+ "module": "Shivji Valji",
+ "custom": 0,
+ "istable": 0,
+ "editable_grid": 0,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "SHED-.####",
+   "default": "SHED-.####",
+   "hidden": 1
+  },
+  {
+   "fieldname": "shed_name",
+   "fieldtype": "Data",
+   "label": "Shed Name / Tag",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nMobilising\nLive\nExtension\nDismantling\nClosed",
+   "default": "Planned",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Shed Type (Item)",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Client",
+   "options": "Customer",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "plant",
+   "fieldtype": "Link",
+   "label": "Plant / Site",
+   "options": "Client Plant",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "owner_user",
+   "fieldtype": "Link",
+   "label": "Owner",
+   "options": "User",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "s2",
+   "fieldtype": "Section Break",
+   "label": "Size & Dates"
+  },
+  {
+   "fieldname": "area_sqft",
+   "fieldtype": "Float",
+   "label": "Area (sq ft)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "Contract End Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "c2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "days_to_end",
+   "fieldtype": "Int",
+   "label": "Days to Contract End",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "extensions",
+   "fieldtype": "Int",
+   "label": "No. of Extensions",
+   "default": "0"
+  },
+  {
+   "fieldname": "original_shed",
+   "fieldtype": "Link",
+   "label": "Original Shed (rollover)",
+   "options": "Shed"
+  },
+  {
+   "fieldname": "decision",
+   "fieldtype": "Select",
+   "label": "Extend / Dismantle Decision",
+   "options": "\nPending\nExtend\nDismantle",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "s3",
+   "fieldtype": "Section Break",
+   "label": "Commercials"
+  },
+  {
+   "fieldname": "monthly_rate_psf",
+   "fieldtype": "Currency",
+   "label": "Rate / sq ft / month"
+  },
+  {
+   "fieldname": "monthly_revenue",
+   "fieldtype": "Currency",
+   "label": "Monthly Revenue",
+   "read_only": 1
+  },
+  {
+   "fieldname": "c3",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "cost_to_date",
+   "fieldtype": "Currency",
+   "label": "Cost to Date"
+  },
+  {
+   "fieldname": "margin_pct",
+   "fieldtype": "Percent",
+   "label": "Margin % (to date)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "condition",
+   "fieldtype": "Select",
+   "label": "Condition",
+   "options": "Good\nFair\nNeeds Repair"
+  },
+  {
+   "fieldname": "s4",
+   "fieldtype": "Section Break",
+   "label": "Repair Log"
+  },
+  {
+   "fieldname": "repairs",
+   "fieldtype": "Table",
+   "label": "Repairs",
+   "options": "Shed Repair"
+  },
+  {
+   "fieldname": "s5",
+   "fieldtype": "Section Break",
+   "label": "Closure"
+  },
+  {
+   "fieldname": "material_reconciled",
+   "fieldtype": "Check",
+   "label": "Material Reconciled (required to close)"
+  },
+  {
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Notes"
+  },
+  {
+   "fieldname": "s6",
+   "fieldtype": "Section Break",
+   "label": "Costing, Geo & Design"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center",
+   "read_only": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Site Warehouse",
+   "options": "Warehouse",
+   "read_only": 1
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Float",
+   "label": "Latitude",
+   "precision": "6"
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "label": "Longitude",
+   "precision": "6"
+  },
+  {
+   "fieldname": "c6",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "revenue_to_date",
+   "fieldtype": "Currency",
+   "label": "Revenue to Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "effort_days",
+   "fieldtype": "Float",
+   "label": "Crew Effort (man-days)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "budget_created",
+   "fieldtype": "Check",
+   "label": "Budget Created",
+   "read_only": 1
+  },
+  {
+   "fieldname": "s7",
+   "fieldtype": "Section Break",
+   "label": "Design Quantities"
+  },
+  {
+   "fieldname": "design_items",
+   "fieldtype": "Table",
+   "label": "Design Items",
+   "options": "Shed Design Item"
+  },
+  {
+   "fieldname": "gantt_color",
+   "fieldtype": "Data",
+   "label": "Gantt Colour",
+   "hidden": 1,
+   "read_only": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "owner": "Administrator",
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field",
+ "title_field": "shed_name",
+ "search_fields": "shed_name,customer,plant",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Sales User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "share": 1,
+   "print": 1,
+   "email": 1
+  }
+ ]
+}

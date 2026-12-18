@@ -1,0 +1,849 @@
+[
+{
+"req_id": "R001",
+"area": "Client master and CRM",
+"requirement": "One client master",
+"detail": "Client records currently sit in several separate tools. One ID per client with a hierarchy (group \u2192 legal entity/GSTIN \u2192 plant/site \u2192 contacts), duplicate checks, and one owner approving every new client.",
+"cat": "Configuration"
+},
+{
+"req_id": "R002",
+"area": "Client master and CRM",
+"requirement": "Everything linked to client and plant",
+"detail": "Enquiries, quotes, POs, sheds, dispatches, invoices, receipts, calls and costs all linked to the client and plant.",
+"cat": "Configuration"
+},
+{
+"req_id": "R003",
+"area": "Client master and CRM",
+"requirement": "Contacts and relationships",
+"detail": "Relationship contacts are spread across individual devices and inboxes. Contacts held in the CRM by role (decision maker, procurement, plant head, accounts), with last-contact date, job changes tracked and a regular touch cadence for key accounts.",
+"cat": "Customisation"
+},
+{
+"req_id": "R004",
+"area": "Client master and CRM",
+"requirement": "Account tiers and owners",
+"detail": "A named relationship owner for each key account, account plans, and health signals such as payment delays, repair frequency, complaints and contracts nearing expiry.",
+"cat": "Customisation"
+},
+{
+"req_id": "R005",
+"area": "Client master and CRM",
+"requirement": "Customer 360 view",
+"detail": "For each group and each plant: open deals and quotes, live sheds and PO balances, material deployed, unbilled and upcoming milestones, receivables and ageing, profitability, contracts nearing expiry, repair history, compliance status, call and collection history, cross-sell gaps.",
+"cat": "Customisation"
+},
+{
+"req_id": "R006",
+"area": "Client master and CRM",
+"requirement": "Cross-sell and upsell tracking",
+"detail": "What each plant buys today versus what it could buy. Opportunities created automatically when a contract nears its end, when another plant of the same group appears, or when a supply-only client could take services.",
+"cat": "Customisation"
+},
+{
+"req_id": "R007",
+"area": "Leads and sales follow-up",
+"requirement": "Enquiry capture from every channel",
+"detail": "Website, email, phone, WhatsApp, referrals and tender portals. Source, product, industry, location, and the enquiry's own wording and language are all mandatory.",
+"cat": "Configuration"
+},
+{
+"req_id": "R008",
+"area": "Leads and sales follow-up",
+"requirement": "Lead qualification rules",
+"detail": "Each lead scored on estimated contract value, fit, client history and urgency. The tier sets who qualifies it, how fast to respond, whether to visit the site and within how many days, and how deep the qualification goes. Every dropped lead records a reason.",
+"cat": "Customisation"
+},
+{
+"req_id": "R009",
+"area": "Leads and sales follow-up",
+"requirement": "Follow-up discipline",
+"detail": "Tasks and reminders for every open enquiry and every sent quote, follow-ups on the same email thread, and stale deals flagged.",
+"cat": "Configuration"
+},
+{
+"req_id": "R010",
+"area": "Leads and sales follow-up",
+"requirement": "Automatic call logging",
+"detail": "Sales and collection calls (number, duration, recording where permitted, notes) logged straight into the CRM, so nobody has to log by hand.",
+"cat": "Configuration"
+},
+{
+"req_id": "R011",
+"area": "Leads and sales follow-up",
+"requirement": "Win/loss reasons",
+"detail": "Captured and analysed by product, segment, source and region.",
+"cat": "Configuration"
+},
+{
+"req_id": "R012",
+"area": "Leads and sales follow-up",
+"requirement": "Keyword and language analysis",
+"detail": "Analysis of enquiry wording and language to guide SEO and advertising.",
+"cat": "Customisation"
+},
+{
+"req_id": "R013",
+"area": "Leads and sales follow-up",
+"requirement": "Marketing support",
+"detail": "Brochures and case studies sent automatically with the first reply, with views tracked.",
+"cat": "Customisation"
+},
+{
+"req_id": "R014",
+"area": "Costing, pricing and quotations",
+"requirement": "Rental costing model",
+"detail": "Cost of using reusable material per sq ft per month (purchase cost, life, refurbishment, loss, cost of money, utilisation), plus mob/demob, labour, transport, consumables and site overheads. Gives a floor price and a target price.",
+"cat": "Customisation"
+},
+{
+"req_id": "R015",
+"area": "Costing, pricing and quotations",
+"requirement": "Contract value view",
+"detail": "Total value per sq ft over the contract period, and when the cash arrives, not only the monthly rate.",
+"cat": "Customisation"
+},
+{
+"req_id": "R016",
+"area": "Costing, pricing and quotations",
+"requirement": "Quotations from templates",
+"detail": "Versions, status (draft, sent, revised, won, lost), validity, standard terms and PDF output.",
+"cat": "Configuration"
+},
+{
+"req_id": "R017",
+"area": "Costing, pricing and quotations",
+"requirement": "Pricing approvals in the system",
+"detail": "Approval by threshold (at target, below target, below floor), each with a reason. A central price history by client, plant, product, size and duration.",
+"cat": "Configuration"
+},
+{
+"req_id": "R018",
+"area": "Costing, pricing and quotations",
+"requirement": "RFQ analysis with AI",
+"detail": "Pull out scope, specifications, compliance needs, payment terms, penalties and risky clauses, then pre-fill the quote and the compliance checklist.",
+"cat": "Customisation"
+},
+{
+"req_id": "R019",
+"area": "Costing, pricing and quotations",
+"requirement": "Price realisation analytics",
+"detail": "How prices move between first quote and final contract (through negotiation, reverse auctions and scope changes), and how that relates to conversion, by segment. Year-on-year comparison of repeat jobs at the same client and plant.",
+"cat": "Customisation"
+},
+{
+"req_id": "R020",
+"area": "Costing, pricing and quotations",
+"requirement": "Auction and tender intelligence",
+"detail": "A log of every reverse auction (our bid in each round, our rank, the L1 price, the winner). Post-mortems after each one, and a brief before each one with a suggested opening bid, floor and bid/no-bid call.",
+"cat": "Customisation"
+},
+{
+"req_id": "R021",
+"area": "Contracts, POs and sales orders",
+"requirement": "PO stage tracking",
+"detail": "LOI \u2192 draft PO \u2192 final PO \u2192 returned with comments \u2192 mutually approved \u2192 amendments, with versions, who it is pending with, and ageing at each stage.",
+"cat": "Customisation"
+},
+{
+"req_id": "R022",
+"area": "Contracts, POs and sales orders",
+"requirement": "PO intake from email",
+"detail": "POs read automatically and compared with our quote; differences flagged for review.",
+"cat": "Customisation"
+},
+{
+"req_id": "R023",
+"area": "Contracts, POs and sales orders",
+"requirement": "Sales order on every win",
+"detail": "PO lines (area or quantity, rate, period), payment schedule and mobilisation dates, linked to the client, plant and sheds.",
+"cat": "Configuration"
+},
+{
+"req_id": "R024",
+"area": "Contracts, POs and sales orders",
+"requirement": "PO consumption tracking",
+"detail": "Balance quantity and % consumed on each PO line, alerts at set thresholds and near expiry, and the amendment request drafted.",
+"cat": "Configuration"
+},
+{
+"req_id": "R025",
+"area": "Contracts, POs and sales orders",
+"requirement": "Work before final PO",
+"detail": "Rules for starting work before a final PO, with approval.",
+"cat": "Configuration"
+},
+{
+"req_id": "R026",
+"area": "Contracts, POs and sales orders",
+"requirement": "Sales-to-operations handover pack",
+"detail": "Generated from the deal: scope, drawings, quantities, dates, contacts, site access and gate rules, compliance needs, payment milestones and special commitments. Operations signs it off before mobilising.",
+"cat": "Configuration"
+},
+{
+"req_id": "R027",
+"area": "Renewals, extensions and dismantling",
+"requirement": "Contract-end tracking",
+"detail": "For every shed, with alerts to the owner at set intervals (e.g. 60, 30 and 15 days before the end).",
+"cat": "Configuration"
+},
+{
+"req_id": "R028",
+"area": "Renewals, extensions and dismantling",
+"requirement": "Reminders on one email thread",
+"detail": "Client reminders sent as replies on one thread per contract or shed, never as fresh emails, so the whole history stays together.",
+"cat": "Customisation"
+},
+{
+"req_id": "R029",
+"area": "Renewals, extensions and dismantling",
+"requirement": "Extend-or-dismantle decision",
+"detail": "Recorded against the contract, with an extension price suggested from history and the PO amendment or new PO tracked through to approval.",
+"cat": "Customisation"
+},
+{
+"req_id": "R030",
+"area": "Renewals, extensions and dismantling",
+"requirement": "Rollovers and repeated extensions",
+"detail": "Handled without losing the link to the original shed and contract.",
+"cat": "Configuration"
+},
+{
+"req_id": "R031",
+"area": "Renewals, extensions and dismantling",
+"requirement": "Dismantling planned",
+"detail": "Crew, transport, material return and closure documents. No shed closes until its material is reconciled.",
+"cat": "Customisation"
+},
+{
+"req_id": "R032",
+"area": "Renewals, extensions and dismantling",
+"requirement": "Renewal metrics",
+"detail": "Renewal rate, overdue decisions, and revenue at risk from expiring contracts.",
+"cat": "Customisation"
+},
+{
+"req_id": "R033",
+"area": "Billing",
+"requirement": "Billing schedule on the contract",
+"detail": "Milestone lines (advance, on material receipt, on handover or work completion, monthly instalments, monthly area-based billing), each triggered by a date or an event recorded in the system.",
+"cat": "Customisation"
+},
+{
+"req_id": "R034",
+"area": "Billing",
+"requirement": "Joint measurement at site",
+"detail": "Captured on mobile, signed by both sides, and fed straight into area-based invoices.",
+"cat": "Customisation"
+},
+{
+"req_id": "R035",
+"area": "Billing",
+"requirement": "Draft invoices created automatically",
+"detail": "When due, with the evidence attached, for review and posting. Proforma invoices for advances.",
+"cat": "Customisation"
+},
+{
+"req_id": "R036",
+"area": "Billing",
+"requirement": "Billing assurance: rate",
+"detail": "The rate comes from the PO and is never typed in.",
+"cat": "Configuration"
+},
+{
+"req_id": "R037",
+"area": "Billing",
+"requirement": "Billing assurance: period and quantity",
+"detail": "Periods checked for gaps and overlaps; billed area checked against the measurement.",
+"cat": "Customisation"
+},
+{
+"req_id": "R038",
+"area": "Billing",
+"requirement": "Billing assurance: completeness",
+"detail": "Invoice lines checked against PO scope, including mob/demob, extra area, billable repairs and transport. Extra work logged at site raises a billing flag.",
+"cat": "Customisation"
+},
+{
+"req_id": "R039",
+"area": "Billing",
+"requirement": "Billing assurance: party and tax",
+"detail": "Entity, client GSTIN, plant and GST rate checked.",
+"cat": "Configuration"
+},
+{
+"req_id": "R040",
+"area": "Billing",
+"requirement": "Billing assurance: exceptions and reconciliation",
+"detail": "An exception report lists any live shed without an invoice for the period. A monthly reconciliation compares billed amounts with expected billing. Credit notes tracked by reason. Maker-checker before posting.",
+"cat": "Customisation"
+},
+{
+"req_id": "R041",
+"area": "Billing",
+"requirement": "Client portal submissions",
+"detail": "Tracked with status and supporting documents.",
+"cat": "Configuration"
+},
+{
+"req_id": "R042",
+"area": "Billing",
+"requirement": "Billing across entities",
+"detail": "With inter-company handling done correctly.",
+"cat": "Configuration"
+},
+{
+"req_id": "R043",
+"area": "Revenue recognition and deferral",
+"requirement": "Automatic revenue deferral",
+"detail": "Invoices covering a period, and advances, recognised month by month over the service period. Today this is maintained in spreadsheets.",
+"cat": "Configuration"
+},
+{
+"req_id": "R044",
+"area": "Revenue recognition and deferral",
+"requirement": "Treatment rules",
+"detail": "Agreed for rent, mob/demob, one-time charges and advances, then applied automatically.",
+"cat": "Configuration"
+},
+{
+"req_id": "R045",
+"area": "Revenue recognition and deferral",
+"requirement": "Unbilled revenue and accruals",
+"detail": "Posted at month end, so the monthly P&L is right.",
+"cat": "Customisation"
+},
+{
+"req_id": "R046",
+"area": "Revenue recognition and deferral",
+"requirement": "Deferred balances migrated",
+"detail": "Contract by contract at go-live.",
+"cat": "Configuration"
+},
+{
+"req_id": "R047",
+"area": "Collections and receivables",
+"requirement": "Receivables ageing",
+"detail": "By client group, plant, contract and owner, with the reason each invoice is stuck (portal upload, documents, dispute, PO pending).",
+"cat": "Customisation"
+},
+{
+"req_id": "R048",
+"area": "Collections and receivables",
+"requirement": "Automated reminders and promise tracking",
+"detail": "Reminder sequences on the same email thread; collection calls logged; promise-to-pay tracking with alerts on broken promises and escalation rules.",
+"cat": "Customisation"
+},
+{
+"req_id": "R049",
+"area": "Collections and receivables",
+"requirement": "Receipt matching",
+"detail": "From bank statements, including part payments, TDS deductions and combined payments.",
+"cat": "Configuration"
+},
+{
+"req_id": "R050",
+"area": "Collections and receivables",
+"requirement": "Late-payment interest",
+"detail": "Calculated where contracts or law allow, and shown on the ageing report.",
+"cat": "Configuration"
+},
+{
+"req_id": "R051",
+"area": "Collections and receivables",
+"requirement": "Collections briefs",
+"detail": "Daily and weekly, for the receivables team and management.",
+"cat": "Configuration"
+},
+{
+"req_id": "R052",
+"area": "Sheds and assets",
+"requirement": "Each shed as its own record for life",
+"detail": "ID, type, size, site, client, PO, dates, extensions and condition. Cost, revenue, margin and effort per shed, even when several sheds stand at one site.",
+"cat": "Configuration"
+},
+{
+"req_id": "R053",
+"area": "Sheds and assets",
+"requirement": "Asset register for reusable material",
+"detail": "Three tracking classes: serialised items (e.g. steel trusses), bulk reusable stock (e.g. poles, tarpaulins), and consumables expensed to the shed. Valuation and utilisation for each.",
+"cat": "Configuration"
+},
+{
+"req_id": "R054",
+"area": "Sheds and assets",
+"requirement": "Repair log per shed",
+"detail": "Cause, labour, material, cost and whether billable, with analysis of repeat failures by design, client and site conditions.",
+"cat": "Configuration"
+},
+{
+"req_id": "R055",
+"area": "Sheds and assets",
+"requirement": "Preventive maintenance",
+"detail": "Schedules for live sheds, lifting gear, tools and equipment, with checklists, photo evidence and overdue escalation.",
+"cat": "Configuration"
+},
+{
+"req_id": "R056",
+"area": "Sheds and assets",
+"requirement": "Upkeep cost by material type",
+"detail": "Refurbishment, repair, cleaning, storage and handling, per deployment cycle.",
+"cat": "Customisation"
+},
+{
+"req_id": "R057",
+"area": "Site operations (mobile)",
+"requirement": "Daily site report",
+"detail": "Attendance confirmation, crew-to-shed tagging, progress (area or stage) and photos.",
+"cat": "Customisation"
+},
+{
+"req_id": "R058",
+"area": "Site operations (mobile)",
+"requirement": "Site diary per shed",
+"detail": "Time-stamped, location-tagged photos and activity, replacing chat groups as the record.",
+"cat": "Customisation"
+},
+{
+"req_id": "R059",
+"area": "Site operations (mobile)",
+"requirement": "Site documents from templates",
+"detail": "Work completion and handover certificates, balance material notes, repair certificates. Signed copies stored against the shed, with a status for each document.",
+"cat": "Customisation"
+},
+{
+"req_id": "R060",
+"area": "Site operations (mobile)",
+"requirement": "Quality and safety checklists",
+"detail": "By stage (erection, anchoring, handover, dismantling), plus audit visits with issues tracked to closure.",
+"cat": "Customisation"
+},
+{
+"req_id": "R061",
+"area": "Site operations (mobile)",
+"requirement": "Field team check-in",
+"detail": "With location, and a visit log by site and purpose.",
+"cat": "Configuration"
+},
+{
+"req_id": "R062",
+"area": "Site operations (mobile)",
+"requirement": "Gate-pass packs",
+"detail": "Per worker per client, ready before the crew arrives.",
+"cat": "Customisation"
+},
+{
+"req_id": "R063",
+"area": "Site operations (mobile)",
+"requirement": "Offline and simple",
+"detail": "Works offline where network is weak, on basic Android phones, simple enough to complete every day.",
+"cat": "Customisation"
+},
+{
+"req_id": "R064",
+"area": "Material, inventory and logistics",
+"requirement": "Indents (material requests)",
+"detail": "From site or office, with item, quantity, shed and required-by date.",
+"cat": "Configuration"
+},
+{
+"req_id": "R065",
+"area": "Material, inventory and logistics",
+"requirement": "Stock check across all locations",
+"detail": "Before anything is bought, with transfer suggestions and idle stock offered first.",
+"cat": "Customisation"
+},
+{
+"req_id": "R066",
+"area": "Material, inventory and logistics",
+"requirement": "Dispatch notes and notifications",
+"detail": "Generated from the request, with an automatic message to site (vehicle, LR, ETA); stock shown as in transit until received.",
+"cat": "Configuration"
+},
+{
+"req_id": "R067",
+"area": "Material, inventory and logistics",
+"requirement": "Receipt on mobile",
+"detail": "Shortages and damage flagged by photo.",
+"cat": "Configuration"
+},
+{
+"req_id": "R068",
+"area": "Material, inventory and logistics",
+"requirement": "Issue against design quantity",
+"detail": "Per shed, with excess flagged and returnables (camp items, tools) tracked back.",
+"cat": "Customisation"
+},
+{
+"req_id": "R069",
+"area": "Material, inventory and logistics",
+"requirement": "Reconciliation at dismantling",
+"detail": "Issued versus design versus returned versus consumed, valued, with variance sign-off before the shed closes.",
+"cat": "Customisation"
+},
+{
+"req_id": "R070",
+"area": "Material, inventory and logistics",
+"requirement": "Idle stock and repeat purchases",
+"detail": "Idle and slow-moving stock reports, and alerts when an item held elsewhere is about to be bought again.",
+"cat": "Customisation"
+},
+{
+"req_id": "R071",
+"area": "Material, inventory and logistics",
+"requirement": "Transport",
+"detail": "Several quotes per trip, rate history by route and vehicle type, and an in-transit view.",
+"cat": "Configuration"
+},
+{
+"req_id": "R072",
+"area": "Material, inventory and logistics",
+"requirement": "Warehouse work log",
+"detail": "Output by worker or team (loading, sorting, repair, refurbishment), and how fast returned material is ready to go out again.",
+"cat": "Configuration"
+},
+{
+"req_id": "R073",
+"area": "Material, inventory and logistics",
+"requirement": "Clean item master",
+"detail": "Naming convention, no duplicates, one unit of measure with conversions (e.g. kg to pieces), controlled creation of new items, sites and sheds.",
+"cat": "Configuration"
+},
+{
+"req_id": "R074",
+"area": "Job work",
+"requirement": "Job workers as warehouses",
+"detail": "Material sent, converted, returned and in stock.",
+"cat": "Configuration"
+},
+{
+"req_id": "R075",
+"area": "Job work",
+"requirement": "Wastage norms",
+"detail": "On each job-work order, reconciled at periodic audits.",
+"cat": "Configuration"
+},
+{
+"req_id": "R076",
+"area": "Job work",
+"requirement": "Ageing and carrying cost",
+"detail": "Of material held with job workers, and turnaround tracking for each job worker.",
+"cat": "Configuration"
+},
+{
+"req_id": "R077",
+"area": "Job work",
+"requirement": "GST job-work compliance",
+"detail": "For material sent and returned.",
+"cat": "Configuration"
+},
+{
+"req_id": "R078",
+"area": "Procurement and vendor payments",
+"requirement": "Requisition to payment",
+"detail": "Purchase requisition \u2192 quotes \u2192 comparison \u2192 PO \u2192 goods receipt \u2192 bill, with a three-way match of quantity and rate.",
+"cat": "Configuration"
+},
+{
+"req_id": "R079",
+"area": "Procurement and vendor payments",
+"requirement": "PO threshold and rate contracts",
+"detail": "A PO required above a set value; rate contracts for repeat items.",
+"cat": "Customisation"
+},
+{
+"req_id": "R080",
+"area": "Procurement and vendor payments",
+"requirement": "Supplier bills from email",
+"detail": "Read and matched automatically.",
+"cat": "Customisation"
+},
+{
+"req_id": "R081",
+"area": "Procurement and vendor payments",
+"requirement": "Incoming quality inspection",
+"detail": "Test certificates checked against material, periodic third-party testing, supplier ratings.",
+"cat": "Configuration"
+},
+{
+"req_id": "R082",
+"area": "Procurement and vendor payments",
+"requirement": "Spend analysis",
+"detail": "By category, site and vendor, with consumption norms for site consumables.",
+"cat": "Configuration"
+},
+{
+"req_id": "R083",
+"area": "Procurement and vendor payments",
+"requirement": "Payment runs",
+"detail": "Fixed payment runs, with bank and UPI payouts.",
+"cat": "Customisation"
+},
+{
+"req_id": "R084",
+"area": "Procurement and vendor payments",
+"requirement": "Site expenses on mobile",
+"detail": "Bill photo, category and shed, checked against policy and norms rather than arithmetic only, so settlement is faster.",
+"cat": "Configuration"
+},
+{
+"req_id": "R085",
+"area": "Approvals and controls",
+"requirement": "Delegation-of-authority matrix",
+"detail": "Covering payments, POs, vendor onboarding, pricing and discounts, credit terms and write-offs, site advances, hiring and salary changes, and work before a final PO.",
+"cat": "Configuration"
+},
+{
+"req_id": "R086",
+"area": "Approvals and controls",
+"requirement": "Mobile approvals",
+"detail": "With supporting documents attached and a full audit trail, replacing approvals over chat.",
+"cat": "Configuration"
+},
+{
+"req_id": "R087",
+"area": "Approvals and controls",
+"requirement": "Segregation of duties and exception reports",
+"detail": "Payments without a PO, bills split to stay under a limit, changed vendor bank details, approvals outside the matrix.",
+"cat": "Customisation"
+},
+{
+"req_id": "R088",
+"area": "Approvals and controls",
+"requirement": "Internal audit support",
+"detail": "Including sample checks of billing and payments.",
+"cat": "Customisation"
+},
+{
+"req_id": "R089",
+"area": "Workforce, attendance and payroll",
+"requirement": "One attendance flow",
+"detail": "From our existing attendance app, reconciled daily against the supervisor's count, locked for the period before payroll.",
+"cat": "Customisation"
+},
+{
+"req_id": "R090",
+"area": "Workforce, attendance and payroll",
+"requirement": "Payroll for all worker types",
+"detail": "Daily-wage, monthly and output-based workers: rates by skill, overtime, allowances, advance recovery and statutory deductions, with bank payout and payslips. Replaces spreadsheet calculations.",
+"cat": "Configuration"
+},
+{
+"req_id": "R091",
+"area": "Workforce, attendance and payroll",
+"requirement": "Labour cost to sheds daily",
+"detail": "Posted from attendance and crew tags.",
+"cat": "Customisation"
+},
+{
+"req_id": "R092",
+"area": "Workforce, attendance and payroll",
+"requirement": "Complete worker files",
+"detail": "ID, bank details, PF/ESIC, photo, medical, insurance and training, with expiry alerts. No deployment without a complete file.",
+"cat": "Customisation"
+},
+{
+"req_id": "R093",
+"area": "Workforce, attendance and payroll",
+"requirement": "Skills and training records",
+"detail": "Used for deployment and skill-based pay.",
+"cat": "Configuration"
+},
+{
+"req_id": "R094",
+"area": "Workforce, attendance and payroll",
+"requirement": "Office staff on HR",
+"detail": "Records, attendance and leave.",
+"cat": "Configuration"
+},
+{
+"req_id": "R095",
+"area": "Compliance and client documentation",
+"requirement": "Client compliance matrix",
+"detail": "Which documents, in what format, through which portal, by when, for each client.",
+"cat": "Customisation"
+},
+{
+"req_id": "R096",
+"area": "Compliance and client documentation",
+"requirement": "Compliance packs from payroll",
+"detail": "Wage register, attendance, PF/ESIC challans, insurance, checked by a second person before submission.",
+"cat": "Customisation"
+},
+{
+"req_id": "R097",
+"area": "Compliance and client documentation",
+"requirement": "Rejection log and calendar",
+"detail": "Rejections logged with reasons; a compliance calendar with owners.",
+"cat": "Customisation"
+},
+{
+"req_id": "R098",
+"area": "Compliance and client documentation",
+"requirement": "Statutory compliance",
+"detail": "GST, TDS, PF/ESIC and e-invoicing across entities.",
+"cat": "Configuration"
+},
+{
+"req_id": "R099",
+"area": "Finance and reporting",
+"requirement": "Monthly close",
+"detail": "Checklist with owners and deadlines.",
+"cat": "Configuration"
+},
+{
+"req_id": "R100",
+"area": "Finance and reporting",
+"requirement": "Costs booked to sheds automatically",
+"detail": "From the transaction, with no manual cost-centre choice. Shared site costs split by rule.",
+"cat": "Customisation"
+},
+{
+"req_id": "R101",
+"area": "Finance and reporting",
+"requirement": "Daily cost tracker",
+"detail": "Per shed and site: labour, material, transport, equipment hire and expenses.",
+"cat": "Configuration"
+},
+{
+"req_id": "R102",
+"area": "Finance and reporting",
+"requirement": "Budget versus actual per shed",
+"detail": "From the quote's cost breakdown, with overrun alerts and a closure review that feeds back into costing.",
+"cat": "Configuration"
+},
+{
+"req_id": "R103",
+"area": "Finance and reporting",
+"requirement": "Entries from source documents",
+"detail": "References filled in automatically instead of typed narrations.",
+"cat": "Configuration"
+},
+{
+"req_id": "R104",
+"area": "Finance and reporting",
+"requirement": "Inter-company recharges",
+"detail": "For shared labour and material.",
+"cat": "Configuration"
+},
+{
+"req_id": "R105",
+"area": "Finance and reporting",
+"requirement": "Weekly flash and monthly MIS",
+"detail": "P&L by entity, vertical and shed; actual versus target; receivables; utilisation; leakage; pipeline.",
+"cat": "Customisation"
+},
+{
+"req_id": "R106",
+"area": "Finance and reporting",
+"requirement": "Portfolio analysis and FP&A",
+"detail": "By vertical, size, industry, client, region and season; budget, rolling forecast, cash-flow forecast and scenarios.",
+"cat": "Customisation"
+},
+{
+"req_id": "R107",
+"area": "Finance and reporting",
+"requirement": "Cost of money tied up",
+"detail": "In idle stock, job-work material and overdue receivables.",
+"cat": "Customisation"
+},
+{
+"req_id": "R108",
+"area": "Management, tasks and planning",
+"requirement": "Task management",
+"detail": "Linked to system events and meeting actions, with owners and due dates.",
+"cat": "Configuration"
+},
+{
+"req_id": "R109",
+"area": "Management, tasks and planning",
+"requirement": "Owner on every record",
+"detail": "On every shed, contract, account and report, so every report can be cut by owner.",
+"cat": "Configuration"
+},
+{
+"req_id": "R110",
+"area": "Management, tasks and planning",
+"requirement": "Dashboards and KPIs",
+"detail": "Role-based.",
+"cat": "Configuration"
+},
+{
+"req_id": "R111",
+"area": "Management, tasks and planning",
+"requirement": "Resource and capacity planning",
+"detail": "Upcoming work against crews, skills and material coming free, giving feasible start dates and help with seasonal peaks.",
+"cat": "Customisation"
+},
+{
+"req_id": "R112",
+"area": "Management, tasks and planning",
+"requirement": "Recruitment, onboarding and appraisal",
+"detail": "Open for discussion.",
+"cat": "Configuration"
+},
+{
+"req_id": "R113",
+"area": "Automation and AI",
+"requirement": "Event-driven workflows",
+"detail": "For every handoff, e.g. PO email \u2192 review \u2192 sales order \u2192 proforma for advance \u2192 advance received \u2192 dispatch \u2192 client notified.",
+"cat": "Customisation"
+},
+{
+"req_id": "R114",
+"area": "Automation and AI",
+"requirement": "AI that reads and checks",
+"detail": "POs, RFQs, supplier bills and bank narrations; POs compared with quotes, invoices with POs and measurements.",
+"cat": "Customisation"
+},
+{
+"req_id": "R115",
+"area": "Automation and AI",
+"requirement": "AI that drafts",
+"detail": "Replies, reminders, PO amendment requests, handover summaries and month-end commentary.",
+"cat": "Customisation"
+},
+{
+"req_id": "R116",
+"area": "Automation and AI",
+"requirement": "Daily and weekly AI briefs",
+"detail": "Site and attendance, cash and billing, exceptions for management, sales pipeline.",
+"cat": "Customisation"
+},
+{
+"req_id": "R117",
+"area": "Automation and AI",
+"requirement": "Guardrails",
+"detail": "A person approves anything that commits money, sets a price or goes to a client. Sources shown, full audit trail, business-grade AI provider for confidential data.",
+"cat": "Customisation"
+},
+{
+"req_id": "R118",
+"area": "Analytics and intelligence",
+"requirement": "Geographic views",
+"detail": "Enquiry clusters, live and past sheds, conversion and margin by region, target industrial clusters, distance from our yard.",
+"cat": "Customisation"
+},
+{
+"req_id": "R119",
+"area": "Analytics and intelligence",
+"requirement": "Repeat-business benchmarks",
+"detail": "Year-on-year cost, price and margin for the same client, plant and type of work, shown at quote time.",
+"cat": "Customisation"
+},
+{
+"req_id": "R120",
+"area": "Analytics and intelligence",
+"requirement": "Price realisation and auction analytics",
+"detail": "See Costing, pricing and quotations.",
+"cat": "Customisation"
+},
+{
+"req_id": "R121",
+"area": "Analytics and intelligence",
+"requirement": "Fleet analytics",
+"detail": "Utilisation, idle time, loss and repair rates of reusable material.",
+"cat": "Customisation"
+}
+]
